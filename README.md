@@ -1,0 +1,1 @@
+# otus_qa_python_ui_prestashop_testing
